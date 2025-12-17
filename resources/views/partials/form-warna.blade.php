@@ -1,0 +1,10 @@
+<div>
+    <label class="block font-medium text-gray-700 mb-1">Warna</label>
+    <input
+        type="text"
+        name="warna"
+        id="warna"
+        value="{{ old('warna') }}"
+        class="w-full border border-gray-300 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-400"
+        placeholder="Contoh: Biru navy, Merah, Hitam">
+</div>
